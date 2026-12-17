@@ -77,6 +77,8 @@ body.touch .pc{display:none}
 #rotate div{font-size:64px}
 #touch{display:none}
 body.touch #touch{display:block}
+#touch{position:absolute;inset:0;z-index:1}#panel,#qbox{z-index:5}
+body.touch #ui:has(#panel:not([hidden])) #touch{display:none}
 body.touch #cross .l,body.touch #cross .r{width:10px}body.touch #cross .u,body.touch #cross .d{height:10px}
 body.touch #counters{font-size:14px;line-height:1.35;top:max(8px,env(safe-area-inset-top));left:max(12px,env(safe-area-inset-left))}
 #tLook{position:absolute;inset:0;pointer-events:auto;touch-action:none}
