@@ -1,0 +1,6 @@
+Minigun model: "M134 handheld (Minigun)" by Alexander_Borisevich
+https://sketchfab.com/3d-models/m134-handheld-minigun-8f008c3e18934707a834cde8c72364f5
+License: CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/
+Changes: textures reduced to 2048 px WebP, parts merged into body + spinning barrels, scaled and placed in the first-person hands.
+
+Libraries (MIT License): three.js r170 (c) 2010-2024 three.js authors; three-mesh-bvh 0.8.3 (c) 2020 Garrett Johnson.
